@@ -6,11 +6,11 @@ In this project, I had the goal of researching NBA players' decline due to age. 
 
 This project is broken down into three parts, in which you can find the links to below for full code and project. The rest of this readme will summarize key activities and findings from each section.
 
--   [1\. Data Scraping](https://github.com/kevinkietle/NBA-Age-Decline-Project/blob/main/1.%20NBA%20Age%20Decline%20-%20Data%20Scraping.ipynb)
+-   [1\. Data Scraping](https://github.com/evanwillistech/NBA-Age-Decline-Project/blob/main/1.%20NBA%20Age%20Decline%20-%20Data%20Scraping.ipynb)
 
--   [2\. Data Cleaning](https://github.com/kevinkietle/NBA-Age-Decline-Project/blob/main/2.%20NBA%20Age%20Decline%20-%20Data%20Cleaning.ipynb)
+-   [2\. Data Cleaning](https://github.com/evanwillistech/NBA-Age-Decline-Project/blob/main/2.%20NBA%20Age%20Decline%20-%20Data%20Cleaning.ipynb)
 
--   [3\. EDA and Modeling](https://github.com/kevinkietle/NBA-Age-Decline-Project/blob/main/3.%20NBA%20Age%20Decline%20-%20EDA%20and%20Modeling.ipynb)
+-   [3\. EDA and Modeling](https://github.com/evanwillistech/NBA-Age-Decline-Project/blob/main/3.%20NBA%20Age%20Decline%20-%20EDA%20and%20Modeling.ipynb)
 
 ### Main Takeaways:
 
@@ -105,12 +105,3 @@ There are a few notes I would like to include about this project:
 -   As mentioned, efficiency rank is the catch all metric used to evaluate effectiveness. If you don't trust the efficiency metric at in terms of ranking players relative to one another, this method should be reproduced with your metric of choice (PER, PIE, RAPTOR, LEBRON, APM, etc.)
 
 -   An offshoot of this project that could be interesting could be to look at vitals instead of production. This means looking at player heights, weights, verticals, etc. to see when they drop off. Dependence on athleticism is often cited as a reason players decline faster.
-
-Hope you enjoyed reading through this project!
-
-Feel free to contact me with any questions or inquiries.
-
-LinkedIn - <https://www.linkedin.com/in/kevinkietle/>
-
-Email - <kevinkietle@gmail.com>
-
